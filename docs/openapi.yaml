@@ -1,0 +1,45 @@
+openapi: 3.0.3
+info:
+  title: Infinity Box API
+  version: 1.0.0
+  description: API for the Infinity Box messenger platform.
+
+paths:
+  /v1/auth/otp/request:
+    post:
+      summary: Request OTP
+      tags: [Auth]
+  /v1/auth/otp/verify:
+    post:
+      summary: Verify OTP
+      tags: [Auth]
+  /v1/auth/email/signup:
+    post:
+      summary: Email Signup
+      tags: [Auth]
+  /v1/auth/email/login:
+    post:
+      summary: Email Login
+      tags: [Auth]
+  /v1/chats:
+    get:
+      summary: List chats
+      tags: [Chats]
+    post:
+      summary: Create direct chat
+      tags: [Chats]
+  /v1/chats/{chatId}/messages:
+    get:
+      summary: Get messages
+      tags: [Chats]
+    post:
+      summary: Send message
+      tags: [Chats]
+  /v1/calls/start:
+    post:
+      summary: Start a call
+      tags: [Calls]
+  /v1/admin/overview:
+    get:
+      summary: Admin overview stats
+      tags: [Admin]
